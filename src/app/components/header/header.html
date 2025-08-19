@@ -1,0 +1,27 @@
+<header class="header">
+  <a routerLink="/home" class="logo">
+  <img src="src/assets/logo.png" alt="CoinSphereApp Logo" />
+</a>
+
+
+   
+
+  <!-- Desktop Menu -->
+  <nav class="nav desktop-nav">
+    <a href="#">Services</a>
+    <a routerLink="/stable-coin-list" >Stable Coins</a>
+    <a href="#">Balance: USDT 200</a>
+    <a href="#" style = "font-style: calc(); color: rgb(219, 233, 23);" >Deposit</a>
+  </nav>
+
+  <!-- Mobile Menu Button  -->
+  <div class="menu-icon" (click)="toggleMenu()">☰</div>
+
+  <!-- Mobile Menu -->
+  <nav class="nav mobile-nav" [class.show]="menuOpen">
+    <a href="#" (click)="toggleMenu()">Services</a>
+    <a routerLink="/stable-coin-list" routerLinkActive="active" (click)="toggleMenu()">Products</a>
+    <a href="#" (click)="toggleMenu()">About</a>
+    <a href="#" (click)="toggleMenu()">Balance: USDT 200 </a>
+  </nav>
+</header>

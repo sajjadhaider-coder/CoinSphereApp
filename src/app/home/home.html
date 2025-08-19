@@ -1,0 +1,25 @@
+<table border="1" cellpadding="8" cellspacing="0" class="table-style">
+  <thead>
+    <tr>
+      <th>Symbol</th>
+      <th>High Price</th>
+      <th>Low Price</th>
+      <th>Price Change</th>
+      <th>Change(%)</th>
+      <th>Volume</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+     <tr *ngFor="let ticker of tickers">
+         <td>{{ ticker.symbol }}</td>
+      <td>{{ ticker.highPrice }}</td>
+      <td>{{ ticker.lowPrice }}</td>
+      <td>{{ ticker.priceChange }}</td>
+      <td>{{ ticker.priceChangePercent }} %</td>
+       <td>{{ ticker.volume }}</td>
+    </tr>
+  </tbody>
+</table>
+
+
