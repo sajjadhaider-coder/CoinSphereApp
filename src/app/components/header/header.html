@@ -1,17 +1,18 @@
 <header class="header">
-  <a routerLink="/home" class="logo">
-  <img src="src/assets/logo.png" alt="CoinSphereApp Logo" />
-</a>
-
-
+  <div class="logo" style=" background-color: white; width: 55px;">
+    <a routerLink="/home" class="logo" style="height: 8px;">
+      <img style="margin: 0px; padding: 0px; height: 30px;" width="100px" src="logo.png"/>
+   </a>
+  </div>
    
 
   <!-- Desktop Menu -->
   <nav class="nav desktop-nav">
-    <a href="#">Services</a>
+    <a routerLink="/trading-bots">Trading Bots</a>
     <a routerLink="/stable-coin-list" >Stable Coins</a>
     <a href="#">Balance: USDT 200</a>
     <a href="#" style = "font-style: calc(); color: rgb(219, 233, 23);" >Deposit</a>
+    <a routerLink="/login" >Logout</a>
   </nav>
 
   <!-- Mobile Menu Button  -->

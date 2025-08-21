@@ -11,8 +11,8 @@
 }
 
 .logo {
-   height: 40px;       /* adjust height as needed */
-  width: auto;        /* keep aspect ratio */
+   height: 20px;       /* adjust height as needed */
+   width: auto;        /* keep aspect ratio */
   display: block; 
 }
 
